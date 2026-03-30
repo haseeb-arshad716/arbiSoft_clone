@@ -1,38 +1,1254 @@
-.App {
-  text-align: center;
+/* Poppins Bold */
+@font-face {
+  font-family: "Poppins";
+  src: url("../../../public/fonts/Poppins-Bold.eot");
+  src: url("../../../public/fonts/Poppins-Bold.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Poppins-Bold.woff2") format("woff2"), url("../../../public/fonts/Poppins-Bold.woff") format("woff"), url("../../../public/fonts/Poppins-Bold.ttf") format("truetype"), url("../../../public/fonts/Poppins-Bold.svg#Poppins-Bold") format("svg");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+/* Poppins Black */
+@font-face {
+  font-family: "Poppins";
+  src: url("../../../public/fonts/Poppins-Black.eot");
+  src: url("../../../public/fonts/Poppins-Black.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Poppins-Black.woff2") format("woff2"), url("../../../public/fonts/Poppins-Black.woff") format("woff"), url("../../../public/fonts/Poppins-Black.ttf") format("truetype"), url("../../../public/fonts/Poppins-Black.svg#Poppins-Black") format("svg");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+/* Poppins Black Italic */
+@font-face {
+  font-family: "Poppins";
+  src: url("../../../public/fonts/Poppins-BlackItalic.eot");
+  src: url("../../../public/fonts/Poppins-BlackItalic.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Poppins-BlackItalic.woff2") format("woff2"), url("../../../public/fonts/Poppins-BlackItalic.woff") format("woff"), url("../../../public/fonts/Poppins-BlackItalic.ttf") format("truetype"), url("../../../public/fonts/Poppins-BlackItalic.svg#Poppins-BlackItalic") format("svg");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+/* Poppins Light */
+@font-face {
+  font-family: "Poppins";
+  src: url("../../../public/fonts/Poppins-Light.eot");
+  src: url("../../../public/fonts/Poppins-Light.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Poppins-Light.woff2") format("woff2"), url("../../../public/fonts/Poppins-Light.woff") format("woff"), url("../../../public/fonts/Poppins-Light.ttf") format("truetype"), url("../../../public/fonts/Poppins-Light.svg#Poppins-Light") format("svg");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+/* Poppins Medium */
+@font-face {
+  font-family: "Poppins";
+  src: url("../../../public/fonts/Poppins-Medium.eot");
+  src: url("../../../public/fonts/Poppins-Medium.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Poppins-Medium.woff2") format("woff2"), url("../../../public/fonts/Poppins-Medium.woff") format("woff"), url("../../../public/fonts/Poppins-Medium.ttf") format("truetype"), url("../../../public/fonts/Poppins-Medium.svg#Poppins-Medium") format("svg");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+/* Poppins Bold Italic */
+@font-face {
+  font-family: "Poppins";
+  src: url("../../../public/fonts/Poppins-BoldItalic.eot");
+  src: url("../../../public/fonts/Poppins-BoldItalic.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Poppins-BoldItalic.woff2") format("woff2"), url("../../../public/fonts/Poppins-BoldItalic.woff") format("woff"), url("../../../public/fonts/Poppins-BoldItalic.ttf") format("truetype"), url("../../../public/fonts/Poppins-BoldItalic.svg#Poppins-BoldItalic") format("svg");
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
+/* Poppins ExtraBold */
+@font-face {
+  font-family: "Poppins";
+  src: url("../../../public/fonts/Poppins-ExtraBold.eot");
+  src: url("../../../public/fonts/Poppins-ExtraBold.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Poppins-ExtraBold.woff2") format("woff2"), url("../../../public/fonts/Poppins-ExtraBold.woff") format("woff"), url("../../../public/fonts/Poppins-ExtraBold.ttf") format("truetype"), url("../../../public/fonts/Poppins-ExtraBold.svg#Poppins-ExtraBold") format("svg");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+/* Poppins Italic */
+@font-face {
+  font-family: "Poppins";
+  src: url("../../../public/fonts/Poppins-Italic.eot");
+  src: url("../../../public/fonts/Poppins-Italic.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Poppins-Italic.woff2") format("woff2"), url("../../../public/fonts/Poppins-Italic.woff") format("woff"), url("../../../public/fonts/Poppins-Italic.ttf") format("truetype"), url("../../../public/fonts/Poppins-Italic.svg#Poppins-Italic") format("svg");
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+/* Poppins ExtraBold Italic */
+@font-face {
+  font-family: "Poppins";
+  src: url("../../../public/fonts/Poppins-ExtraBoldItalic.eot");
+  src: url("../../../public/fonts/Poppins-ExtraBoldItalic.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Poppins-ExtraBoldItalic.woff2") format("woff2"), url("../../../public/fonts/Poppins-ExtraBoldItalic.woff") format("woff"), url("../../../public/fonts/Poppins-ExtraBoldItalic.ttf") format("truetype"), url("../../../public/fonts/Poppins-ExtraBoldItalic.svg#Poppins-ExtraBoldItalic") format("svg");
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
+/* Poppins ExtraLight */
+@font-face {
+  font-family: "Poppins";
+  src: url("../../../public/fonts/Poppins-ExtraLight.eot");
+  src: url("../../../public/fonts/Poppins-ExtraLight.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Poppins-ExtraLight.woff2") format("woff2"), url("../../../public/fonts/Poppins-ExtraLight.woff") format("woff"), url("../../../public/fonts/Poppins-ExtraLight.ttf") format("truetype"), url("../../../public/fonts/Poppins-ExtraLight.svg#Poppins-ExtraLight") format("svg");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+/* Poppins ExtraLight Italic */
+@font-face {
+  font-family: "Poppins";
+  src: url("../../../public/fonts/Poppins-ExtraLightItalic.eot");
+  src: url("../../../public/fonts/Poppins-ExtraLightItalic.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Poppins-ExtraLightItalic.woff2") format("woff2"), url("../../../public/fonts/Poppins-ExtraLightItalic.woff") format("woff"), url("../../../public/fonts/Poppins-ExtraLightItalic.ttf") format("truetype"), url("../../../public/fonts/Poppins-ExtraLightItalic.svg#Poppins-ExtraLightItalic") format("svg");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+/* Poppins Light Italic */
+@font-face {
+  font-family: "Poppins";
+  src: url("../../../public/fonts/Poppins-LightItalic.eot");
+  src: url("../../../public/fonts/Poppins-LightItalic.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Poppins-LightItalic.woff2") format("woff2"), url("../../../public/fonts/Poppins-LightItalic.woff") format("woff"), url("../../../public/fonts/Poppins-LightItalic.ttf") format("truetype"), url("../../../public/fonts/Poppins-LightItalic.svg#Poppins-LightItalic") format("svg");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+/* Poppins Thin */
+@font-face {
+  font-family: "Poppins";
+  src: url("../../../public/fonts/Poppins-Thin.eot");
+  src: url("../../../public/fonts/Poppins-Thin.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Poppins-Thin.woff2") format("woff2"), url("../../../public/fonts/Poppins-Thin.woff") format("woff"), url("../../../public/fonts/Poppins-Thin.ttf") format("truetype"), url("../../../public/fonts/Poppins-Thin.svg#Poppins-Thin") format("svg");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+/* Poppins SemiBold Italic */
+@font-face {
+  font-family: "Poppins";
+  src: url("../../../public/fonts/Poppins-SemiBoldItalic.eot");
+  src: url("../../../public/fonts/Poppins-SemiBoldItalic.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Poppins-SemiBoldItalic.woff2") format("woff2"), url("../../../public/fonts/Poppins-SemiBoldItalic.woff") format("woff"), url("../../../public/fonts/Poppins-SemiBoldItalic.ttf") format("truetype"), url("../../../public/fonts/Poppins-SemiBoldItalic.svg#Poppins-SemiBoldItalic") format("svg");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+/* Poppins Regular */
+@font-face {
+  font-family: "Poppins";
+  src: url("../../../public/fonts/Poppins-Regular.eot");
+  src: url("../../../public/fonts/Poppins-Regular.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Poppins-Regular.woff2") format("woff2"), url("../../../public/fonts/Poppins-Regular.woff") format("woff"), url("../../../public/fonts/Poppins-Regular.ttf") format("truetype"), url("../../../public/fonts/Poppins-Regular.svg#Poppins-Regular") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+/* Poppins Medium Italic */
+@font-face {
+  font-family: "Poppins";
+  src: url("../../../public/fonts/Poppins-MediumItalic.eot");
+  src: url("../../../public/fonts/Poppins-MediumItalic.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Poppins-MediumItalic.woff2") format("woff2"), url("../../../public/fonts/Poppins-MediumItalic.woff") format("woff"), url("../../../public/fonts/Poppins-MediumItalic.ttf") format("truetype"), url("../../../public/fonts/Poppins-MediumItalic.svg#Poppins-MediumItalic") format("svg");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+/* Poppins SemiBold */
+@font-face {
+  font-family: "Poppins";
+  src: url("../../../public/fonts/Poppins-SemiBold.eot");
+  src: url("../../../public/fonts/Poppins-SemiBold.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Poppins-SemiBold.woff2") format("woff2"), url("../../../public/fonts/Poppins-SemiBold.woff") format("woff"), url("../../../public/fonts/Poppins-SemiBold.ttf") format("truetype"), url("../../../public/fonts/Poppins-SemiBold.svg#Poppins-SemiBold") format("svg");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+/* Poppins Thin Italic */
+@font-face {
+  font-family: "Poppins";
+  src: url("../../../public/fonts/Poppins-ThinItalic.eot");
+  src: url("../../../public/fonts/Poppins-ThinItalic.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Poppins-ThinItalic.woff2") format("woff2"), url("../../../public/fonts/Poppins-ThinItalic.woff") format("woff"), url("../../../public/fonts/Poppins-ThinItalic.ttf") format("truetype"), url("../../../public/fonts/Poppins-ThinItalic.svg#Poppins-ThinItalic") format("svg");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans 18pt";
+  src: url("../../../public/fonts/DMSans18pt-ExtraBold.eot");
+  src: url("../../../public/fonts/DMSans18pt-ExtraBold.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/DMSans18pt-ExtraBold.woff2") format("woff2"), url("../../../public/fonts/DMSans18pt-ExtraBold.woff") format("woff"), url("../../../public/fonts/DMSans18pt-ExtraBold.ttf") format("truetype"), url("../../../public/fonts/DMSans18pt-ExtraBold.svg#DMSans18pt-ExtraBold") format("svg");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans 18pt";
+  src: url("../../../public/fonts/DMSans18pt-Bold.eot");
+  src: url("../../../public/fonts/DMSans18pt-Bold.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/DMSans18pt-Bold.woff2") format("woff2"), url("../../../public/fonts/DMSans18pt-Bold.woff") format("woff"), url("../../../public/fonts/DMSans18pt-Bold.ttf") format("truetype"), url("../../../public/fonts/DMSans18pt-Bold.svg#DMSans18pt-Bold") format("svg");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans 18pt";
+  src: url("../../../public/fonts/DMSans18pt-Light.eot");
+  src: url("../../../public/fonts/DMSans18pt-Light.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/DMSans18pt-Light.woff2") format("woff2"), url("../../../public/fonts/DMSans18pt-Light.woff") format("woff"), url("../../../public/fonts/DMSans18pt-Light.ttf") format("truetype"), url("../../../public/fonts/DMSans18pt-Light.svg#DMSans18pt-Light") format("svg");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans 24pt";
+  src: url("../../../public/fonts/DMSans24pt-Bold.eot");
+  src: url("../../../public/fonts/DMSans24pt-Bold.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/DMSans24pt-Bold.woff2") format("woff2"), url("../../../public/fonts/DMSans24pt-Bold.woff") format("woff"), url("../../../public/fonts/DMSans24pt-Bold.ttf") format("truetype"), url("../../../public/fonts/DMSans24pt-Bold.svg#DMSans24pt-Bold") format("svg");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans 24pt";
+  src: url("../../../public/fonts/DMSans24pt-ExtraBold.eot");
+  src: url("../../../public/fonts/DMSans24pt-ExtraBold.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/DMSans24pt-ExtraBold.woff2") format("woff2"), url("../../../public/fonts/DMSans24pt-ExtraBold.woff") format("woff"), url("../../../public/fonts/DMSans24pt-ExtraBold.ttf") format("truetype"), url("../../../public/fonts/DMSans24pt-ExtraBold.svg#DMSans24pt-ExtraBold") format("svg");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans 24pt";
+  src: url("../../../public/fonts/DMSans24pt-ExtraLight.eot");
+  src: url("../../../public/fonts/DMSans24pt-ExtraLight.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/DMSans24pt-ExtraLight.woff2") format("woff2"), url("../../../public/fonts/DMSans24pt-ExtraLight.woff") format("woff"), url("../../../public/fonts/DMSans24pt-ExtraLight.ttf") format("truetype"), url("../../../public/fonts/DMSans24pt-ExtraLight.svg#DMSans24pt-ExtraLight") format("svg");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans 24pt";
+  src: url("../../../public/fonts/DMSans24pt-SemiBold.eot");
+  src: url("../../../public/fonts/DMSans24pt-SemiBold.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/DMSans24pt-SemiBold.woff2") format("woff2"), url("../../../public/fonts/DMSans24pt-SemiBold.woff") format("woff"), url("../../../public/fonts/DMSans24pt-SemiBold.ttf") format("truetype"), url("../../../public/fonts/DMSans24pt-SemiBold.svg#DMSans24pt-SemiBold") format("svg");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans 24pt";
+  src: url("../../../public/fonts/DMSans24pt-Thin.eot");
+  src: url("../../../public/fonts/DMSans24pt-Thin.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/DMSans24pt-Thin.woff2") format("woff2"), url("../../../public/fonts/DMSans24pt-Thin.woff") format("woff"), url("../../../public/fonts/DMSans24pt-Thin.ttf") format("truetype"), url("../../../public/fonts/DMSans24pt-Thin.svg#DMSans24pt-Thin") format("svg");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("../../../public/fonts/DMSans-BoldItalic.eot");
+  src: url("../../../public/fonts/DMSans-BoldItalic.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/DMSans-BoldItalic.woff2") format("woff2"), url("../../../public/fonts/DMSans-BoldItalic.woff") format("woff"), url("../../../public/fonts/DMSans-BoldItalic.ttf") format("truetype"), url("../../../public/fonts/DMSans-BoldItalic.svg#DMSans-BoldItalic") format("svg");
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("../../../public/fonts/DMSans-ExtraBold.eot");
+  src: url("../../../public/fonts/DMSans-ExtraBold.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/DMSans-ExtraBold.woff2") format("woff2"), url("../../../public/fonts/DMSans-ExtraBold.woff") format("woff"), url("../../../public/fonts/DMSans-ExtraBold.ttf") format("truetype"), url("../../../public/fonts/DMSans-ExtraBold.svg#DMSans-ExtraBold") format("svg");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito";
+  src: url("../../../public/fonts/Nunito-Black.eot");
+  src: url("../../../public/fonts/Nunito-Black.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Nunito-Black.woff2") format("woff2"), url("../../../public/fonts/Nunito-Black.woff") format("woff"), url("../../../public/fonts/Nunito-Black.ttf") format("truetype"), url("../../../public/fonts/Nunito-Black.svg#Nunito-Black") format("svg");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito";
+  src: url("../../../public/fonts/Nunito-ExtraBold.eot");
+  src: url("../../../public/fonts/Nunito-ExtraBold.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Nunito-ExtraBold.woff2") format("woff2"), url("../../../public/fonts/Nunito-ExtraBold.woff") format("woff"), url("../../../public/fonts/Nunito-ExtraBold.ttf") format("truetype"), url("../../../public/fonts/Nunito-ExtraBold.svg#Nunito-ExtraBold") format("svg");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito";
+  src: url("../../../public/fonts/Nunito-Bold.eot");
+  src: url("../../../public/fonts/Nunito-Bold.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Nunito-Bold.woff2") format("woff2"), url("../../../public/fonts/Nunito-Bold.woff") format("woff"), url("../../../public/fonts/Nunito-Bold.ttf") format("truetype"), url("../../../public/fonts/Nunito-Bold.svg#Nunito-Bold") format("svg");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito";
+  src: url("../../../public/fonts/Nunito-ExtraLight.eot");
+  src: url("../../../public/fonts/Nunito-ExtraLight.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Nunito-ExtraLight.woff2") format("woff2"), url("../../../public/fonts/Nunito-ExtraLight.woff") format("woff"), url("../../../public/fonts/Nunito-ExtraLight.ttf") format("truetype"), url("../../../public/fonts/Nunito-ExtraLight.svg#Nunito-ExtraLight") format("svg");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito";
+  src: url("../../../public/fonts/Nunito-Light.eot");
+  src: url("../../../public/fonts/Nunito-Light.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Nunito-Light.woff2") format("woff2"), url("../../../public/fonts/Nunito-Light.woff") format("woff"), url("../../../public/fonts/Nunito-Light.ttf") format("truetype"), url("../../../public/fonts/Nunito-Light.svg#Nunito-Light") format("svg");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito";
+  src: url("../../../public/fonts/Nunito-Medium.eot");
+  src: url("../../../public/fonts/Nunito-Medium.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Nunito-Medium.woff2") format("woff2"), url("../../../public/fonts/Nunito-Medium.woff") format("woff"), url("../../../public/fonts/Nunito-Medium.ttf") format("truetype"), url("../../../public/fonts/Nunito-Medium.svg#Nunito-Medium") format("svg");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito";
+  src: url("../../../public/fonts/Nunito-Regular.eot");
+  src: url("../../../public/fonts/Nunito-Regular.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Nunito-Regular.woff2") format("woff2"), url("../../../public/fonts/Nunito-Regular.woff") format("woff"), url("../../../public/fonts/Nunito-Regular.ttf") format("truetype"), url("../../../public/fonts/Nunito-Regular.svg#Nunito-Regular") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito";
+  src: url("../../../public/fonts/Nunito-SemiBold.eot");
+  src: url("../../../public/fonts/Nunito-SemiBold.eot?#iefix") format("embedded-opentype"), url("../../../public/fonts/Nunito-SemiBold.woff2") format("woff2"), url("../../../public/fonts/Nunito-SemiBold.woff") format("woff"), url("../../../public/fonts/Nunito-SemiBold.ttf") format("truetype"), url("../../../public/fonts/Nunito-SemiBold.svg#Nunito-SemiBold") format("svg");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+header {
+  padding: 8px 2.3em;
+  position: sticky;
+  z-index: 1000;
+  top: 0;
+  background-color: white;
+}
+header a {
+  font-size: 16px;
+  padding: 10px 16px;
+  text-decoration: none;
+  color: black;
+  font-family: "Arial;", sans-serif;
+  -webkit-margin-end: 5px;
+          margin-inline-end: 5px;
+}
+header a:hover {
+  background-color: #dfebf8;
+  border-radius: 20px;
+  color: #0a76db;
+}
+header a .icon {
+  -webkit-transition: -webkit-transform 0.3s ease;
+  transition: -webkit-transform 0.3s ease;
+  transition: transform 0.3s ease;
+  transition: transform 0.3s ease, -webkit-transform 0.3s ease;
+}
+header a .icon:hover {
+  -webkit-transform: rotate(180deg);
+          transform: rotate(180deg);
+}
+header {
+  border-bottom: 1px solid #0a76db;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.mega-menu {
+  position: absolute;
+  top: 101%;
+  left: 0;
+  width: 100vw;
+  background: #fff;
+  padding: 40px;
+  -webkit-box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+          box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+.mega-menu-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.footer-section {
+  background-color: #02264b;
+}
+.footer-section .footer-container {
+  color: white;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  max-width: 1400px;
+  margin: 0 auto;
+  gap: 90px;
+  padding: 48px 16px;
+  position: relative;
+}
+.footer-section .footer-container .footer-left-content {
+  max-width: 652px;
+}
+.footer-section .footer-container .footer-left-content .logo img {
+  width: 128px;
+}
+.footer-section .footer-container .footer-right-content {
+  max-width: 652px;
+}
+.footer-section .footer-container .footer-right-content a {
+  text-decoration: none;
+  color: #bdc5cd;
+  font-family: "Nunito", sans-serif;
+  font-size: 16px;
+}
+.footer-section .footer-container .footer-right-content .footer-links p {
+  font-size: 18px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  margin-bottom: 0;
+}
+.footer-section .footer-container .title {
+  font-size: 56px;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  line-height: 72px;
+  word-spacing: -10px;
+  margin-top: 16px;
+}
+.footer-section .footer-container .title-span {
+  color: #57cba6;
+}
+
+.awards-content {
+  margin-top: 70px;
+}
+.awards-content p {
+  font-size: 22px;
+  margin-bottom: 1rem;
+  font-family: "Inter", sans-serif;
+}
+.awards-content .awards-grid {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.awards-content .award-item {
+  width: 136px;
+  height: 110px;
+  background: #011C37;
+  border-radius: 0.5em;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+.awards-content .award-item img {
+  width: 100%;
+  height: 100%;
+  padding: 1.5em;
+  -o-object-fit: contain;
+     object-fit: contain;
+  -o-object-position: center center;
+     object-position: center center;
+}
+.awards-content .contact-info p {
+  margin-top: 32px;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Nunito", sans-serif;
+}
+
+.office-card .city-name {
+  margin: 0 0 16px 0;
+  font-size: 18px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.office-card .info-item {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 12px;
+  margin-bottom: 4px;
+  color: #bdc5cd;
+  font-size: 16px;
+  font-family: "Nunito", sans-serif;
+}
+.office-card .info-item:last-child {
+  margin-bottom: 0;
+}
+.office-card .info-item .icon {
+  color: #ffffff;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.office-card .info-item span {
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.links-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.primary-button {
+  background-color: #0a76db;
+  color: #ffffff;
+  border-radius: 8px;
+  font-family: "Nunito", sans-serif;
+  padding: 12px 32px;
+  font-size: 16px;
+  border: none;
+}
+.primary-button:hover {
+  background-color: darken #0a76db, 10%;
+}
+
+.hero-container {
+  width: 100%;
+  height: 90vh;
+}
+@media (max-width: 567px) {
+  .hero-container {
+    width: 100%;
   }
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.mySwiper {
+  height: 100%;
+}
+
+.hero-slide {
+  background-size: cover;
+  background-position: center;
+  height: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  padding-left: 5%;
+}
+@media (max-width: 567px) {
+  .hero-slide {
+    width: 100%;
+  }
+}
+
+.hero-content {
+  margin-top: 75px;
+  color: black;
+  text-align: left;
+  max-width: 800px;
+}
+
+.hero-title {
+  font-size: 60px;
+  line-height: 72px;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -2px;
+  color: #223554;
+}
+
+.hero-desc {
+  font-size: 1.2rem;
+  max-width: 620px;
+  margin-bottom: 2rem;
+}
+
+.swiper-pagination {
+  bottom: 40px !important;
+  text-align: left !important;
+  padding-left: 5%;
+  margin-bottom: 80px;
+}
+
+.swiper-pagination-bullet {
+  width: 20px !important;
+  height: 20px !important;
+  background-color: #b6b1b1 !important;
+  opacity: 1;
+  border-radius: 50%;
+  -webkit-transition: all 0.4s ease-in-out;
+  transition: all 0.4s ease-in-out;
+}
+
+.swiper-pagination-bullet-active {
+  width: 50px !important;
+  border-radius: 12px !important;
+  background-color: #007bff !important;
+}
+
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: 45px;
+    line-height: 55px;
+  }
+}
+/* For Mobile (Max 768px) */
+@media (max-width: 768px) {
+  .hero-container {
+    height: 70vh; /* Mobile par height thodi kam */
+  }
+  .hero-slide {
+    padding: 0 5%; /* Center padding */
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center; /* Mobile par text center bhi kar sakte hain */
+  }
+  .hero-content {
+    text-align: center; /* Mobile par centered text aksar behtar lagta hai */
+  }
+  .hero-title {
+    font-size: 32px;
+    line-height: 40px;
+  }
+  .hero-desc {
+    font-size: 1rem;
+  }
+  .swiper-pagination {
+    text-align: center !important;
+    padding-left: 0;
+  }
+}
+.banner-bg {
+  background-color: #F4F8FF;
+}
+.banner-bg .banner-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 72px 16px;
+}
+.banner-bg .banner-container .journey-para {
+  font-size: 45px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  text-align: center;
+  color: #223554;
+}
+.banner-bg .banner-container span {
+  color: #0a76db;
+}
+.banner-bg .score-container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  text-align: center;
+  background-color: #0E3F8A;
+  font-family: "Nunito", sans-serif;
+  padding: 1.25em 1.5em;
+  border-radius: 12px;
+}
+.banner-bg .score-container .score-title {
+  font-size: 35px;
+  color: #ffffff;
+  font-size: "Nunito", sans-serif;
+  font-weight: 600;
+  margin-bottom: 0;
+}
+.banner-bg .score-container .score-para {
+  font-size: 18px;
+  color: #d9d9d9;
+  font-weight: 400;
+}
+
+.clients-section {
+  background: #223554;
+  padding: 60px 0;
+  font-family: "Inter", sans-serif;
+  color: #ffffff;
+}
+.clients-section .title {
+  font-size: 40px;
+  font-weight: 600;
+  margin-bottom: 0;
+}
+.clients-section .description {
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.clients-container {
+  max-width: 1200px;
+  margin: auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 8px;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  margin-top: 32px;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+
+.image-container {
+  width: 115px;
+  height: 115px;
+  background: white;
+  padding: 1em;
+  border-radius: 12px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.simple-banner-container {
+  background-color: #F0F7FD;
+  max-width: 1370px;
+  margin: 0 auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 3em;
+  margin-bottom: 80px;
+}
+.simple-banner-container .row {
+  gap: 96px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.simple-banner-container .left-content {
+  max-width: 590px;
+}
+.simple-banner-container .left-content .title {
+  color: #223554;
+  font-size: 35px;
+  font-weight: 600;
+  font-family: "Inter", sans-serif;
+  letter-spacing: -1px;
+  line-height: 35px;
+}
+.simple-banner-container .left-content .description {
+  font-family: "Nunito", sans-serif;
+  font-size: 20px;
+}
+.simple-banner-container .right-content {
+  max-width: 590px;
+}
+
+.text-container {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  color: #223554;
+  font-size: 48px;
+  margin-bottom: 0;
+}
+
+.newsletter-container {
+  background-color: #001a34;
+  padding: 1.5em 1em;
+}
+.newsletter-container .newsletter-main {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 80px;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+}
+.newsletter-container .newsletter-main .left-content {
+  width: 650px;
   color: white;
 }
-
-.App-link {
-  color: #61dafb;
+.newsletter-container .newsletter-main .left-content .left-heading {
+  font-size: 40px;
+  font-weight: 600;
+  margin-bottom: 0;
+}
+.newsletter-container .newsletter-main .left-content .left-description {
+  font-size: 20px;
+}
+.newsletter-container .newsletter-main .right-content {
+  width: 650px;
+  color: white;
+}
+.newsletter-container .newsletter-main .right-content .input-group {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  width: 100%;
+}
+.newsletter-container .newsletter-main .right-content input {
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+  padding: 30px 10px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+}
+.newsletter-container .newsletter-main .right-content button {
+  padding: 20px 30px;
+  border-radius: 0 4px 4px 0;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+@media (max-width: 992px) {
+  .newsletter-container .newsletter-main {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+  .newsletter-container .newsletter-main .left-content,
+  .newsletter-container .newsletter-main .right-content {
+    width: 100%;
+  }
+  .newsletter-container .newsletter-main .input-group {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+  .newsletter-container .newsletter-main .input-group input, .newsletter-container .newsletter-main .input-group button {
+    width: 100%;
+    border-radius: 4px;
+  }
+  .newsletter-container .newsletter-main .input-group button {
+    margin-top: 10px;
+  }
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.Client-container {
+  max-width: 1400px;
+  padding: 16px;
+  margin: 0 auto;
+}
+.Client-container .para {
+  font-size: 48px;
+  font-weight: 600;
+  font-family: "Inter", sans-serif;
+  color: #223554;
+}
+.Client-container span {
+  color: #0a76db;
+}
+
+.masonry-wrapper {
+  -webkit-column-count: 2;
+     -moz-column-count: 2;
+          column-count: 2;
+  -webkit-column-gap: 16px;
+     -moz-column-gap: 16px;
+          column-gap: 16px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+@media (max-width: 992px) {
+  .masonry-wrapper {
+    -webkit-column-count: 1;
+       -moz-column-count: 1;
+            column-count: 1;
   }
-  to {
-    transform: rotate(360deg);
-  }
+}
+.masonry-wrapper .masonry-item {
+  display: inline-block;
+  width: 100%;
+  margin-bottom: 24px;
+  -webkit-column-break-inside: avoid;
+     -moz-column-break-inside: avoid;
+          break-inside: avoid;
+}
+
+.client-card {
+  max-width: 676px;
+  padding: 28px 32px;
+  border-radius: 16px;
+  border: 1px solid #E5E5E5;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 24px;
+}
+.client-card .card-logo img {
+  max-width: 160px;
+  height: auto;
+  display: block;
+}
+.client-card .card-description {
+  font-size: 16px;
+  line-height: 1.4;
+  color: #1a1a1a;
+  margin: 0;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+}
+.client-card .card-footer {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 16px;
+}
+.client-card .card-footer .avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.client-card .card-footer .user-info {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+.client-card .card-footer .user-info .name {
+  font-size: 16px;
+  color: #1a1a1a;
+  margin: 0;
+}
+.client-card .card-footer .user-info .designation {
+  margin: 0;
+}
+
+.contact-form {
+  max-width: 100%;
+  margin: 0 auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+.contact-form input {
+  border: none;
+  border-bottom: 1px solid #6a6a6a;
+  outline: none;
+  background: transparent;
+  padding: 8px 16px;
+  font-size: 18px;
+  font-family: "Nunito", sans-serif;
+}
+.contact-form textarea {
+  padding: 10px 15px;
+  font-size: 18px;
+  font-family: "Nunito", sans-serif;
+  border: none;
+  border-bottom: 1px solid #6a6a6a;
+  outline: none;
+  background: transparent;
+}
+.contact-form .service {
+  padding: 10px 10px;
+  border: none;
+  border-bottom: 1px solid #6a6a6a !important;
+  outline: none;
+  font-size: 18px;
+  font-family: "Nunito", sans-serif;
+  background: transparent;
+}
+.contact-form .service .select {
+  color: #6a6a6a;
+}
+.contact-form .budget {
+  padding: 8px 16px;
+  border: none;
+  border-bottom: 1px solid #6a6a6a !important;
+  outline: none;
+  background: transparent;
+  font-size: 18px;
+  font-family: "Nunito", sans-serif;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-bottom: 1px solid #6a6a6a;
+  outline: none;
+}
+.contact-form .row {
+  margin-top: 40px;
+}
+.contact-form .left-content {
+  max-width: 579px;
+  background-color: #0a76db;
+}
+.contact-form .left-content .img {
+  width: 70%;
+  position: relative;
+  left: 30%;
+}
+.contact-form .right-content {
+  padding: 64px 32px;
+  width: 933px;
+}
+.contact-form .right-content .heading {
+  font-size: 48px;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  color: #223554;
+  word-spacing: -10px;
+}
+.contact-form .right-content .heading span {
+  color: #0a76db;
+}
+.contact-form .right-content .heading .description {
+  font-size: 18px;
+  font-family: "Nunito", sans-serif;
+}
+.contact-form .request {
+  color: #6a6a6a;
+  font-size: 18px;
+  font-family: "Nunito", sans-serif;
+}
+.contact-form .checkbox {
+  height: 17px;
+  width: 17px;
+}
+.contact-form .code {
+  border-bottom: 1px solid #6a6a6a;
+  padding: 10px 0;
+  margin: 0;
+}
+.contact-form .arrow-svg {
+  -webkit-filter: invert(1);
+          filter: invert(1);
+}
+
+.mega-menu-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 32px;
+}
+
+.mega-left {
+  width: 572px;
+  background-color: #F9FAFF;
+}
+.mega-left .left-para {
+  font-size: 24px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  color: #223554;
+}
+
+.mega-right {
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+  background-color: #FFFFFF;
+}
+
+.logo-list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.logo-box {
+  width: 140px;
+  height: 70px;
+  padding: 10px;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  background: #fff;
+}
+
+.logo-box img {
+  max-width: 100%;
+  max-height: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.stats-list {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 1fr 16px 1fr 16px 1fr;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.stat-item {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 10px;
+}
+
+.stat-icon {
+  width: 40px;
+  height: 40px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  border-radius: 6px;
+}
+
+.number {
+  margin-bottom: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #223554;
+}
+
+.trending-blogs {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 16px; /* space between blog items */
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap; /* agar responsive me wrap ho jaye */
+  margin-top: 20px;
+}
+
+.blog-item {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  width: 128px; /* fixed width */
+  -ms-flex-negative: 0;
+      flex-shrink: 0; /* prevent shrinking in flex */
+}
+
+.blog-item img {
+  width: 128px;
+  height: 82px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 4px;
+}
+
+.blog-title {
+  font-size: 14px;
+  margin-top: 8px;
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.blog-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #5B5BD6; /* underline color */
+  border-radius: 2px;
+}
+
+.bg-text-col {
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.overlay-text {
+  color: #fff; /* text color */
+  font-family: "Inter", sans-serif;
+  padding: 16px 20px;
+}
+.overlay-text .descritopn {
+  font-size: 16px;
+  line-height: 1;
+}
+.overlay-text .NPS {
+  font-size: 40px;
+  font-weight: 700;
+  color: #71BBFF;
+  line-height: -10px;
+  margin-bottom: -20px;
+}
+.overlay-text .nmb {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.services-container h3 {
+  color: #223554;
+}
+.services-container li {
+  list-style-type: none;
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  padding: 4px;
+  -webkit-transition: 0.2s;
+  transition: 0.2s;
+}
+.services-container li:hover {
+  color: #FB9B39;
+  background-color: #FFF6F1;
+  border-radius: 4px;
+  font-weight: 600;
+  translate: 0 2px;
+}
+.services-container .bg {
+  background-color: #F9FAFF;
 }

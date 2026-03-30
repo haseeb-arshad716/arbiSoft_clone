@@ -1,0 +1,28 @@
+.technology-partner {
+    max-width: 1400px;
+    margin: 0 auto;
+
+    margin-top: 40px;
+    .tech-content {
+        padding: 72px 16px;
+
+        .tech-content-container {
+            max-width: 560px;
+
+            .title-tech {
+                font-weight: 600;
+                font-size: 48px;
+                letter-spacing: -2px;
+                line-height: 1.1;
+                color: #223554;
+                margin-bottom: 0;
+            }
+
+            .desc-tech {
+                font-size: 16px;
+
+
+            }
+        }
+    }
+}

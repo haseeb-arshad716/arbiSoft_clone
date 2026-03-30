@@ -1,0 +1,62 @@
+.abc{
+    background-image: url('../../../assets/images/ourProdHero.png');
+     position: relative;
+  background-image: url('../../../assets/images/ourProdHero.png'); // correct image
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  
+}
+$base-font: 'Inter', sans-serif;
+$primary-clr: #007bff;
+
+.our-products-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+ 
+}
+
+.product-card {
+  max-width: 664px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+  height: 100%;
+  &:hover{
+   box-shadow: inset 0px -10px 0px $primary-clr; 
+  }
+
+  .card-image {
+    max-width: 180px;
+    margin-bottom: 20px;
+    
+  }
+
+  .card-desc {
+    font-size: 16px;
+    line-height: 1.2;
+    font-family: $base-font;
+    text-align: start;
+    margin-bottom: 20px;
+  }
+
+  .card-btn {
+    background-color: $primary-clr;
+    padding: 12px 32px;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+}
+
+@media (max-width: 768px) {
+  .product-card {
+    flex: 1 1 100%; 
+  }
+}

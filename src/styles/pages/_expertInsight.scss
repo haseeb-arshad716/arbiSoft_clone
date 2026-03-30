@@ -1,0 +1,107 @@
+.meet-experts-card{
+    padding: 12px 32px;
+    border-radius: $bd-lg;
+    transition: all 0.3s ease;
+    img{
+        border-radius: 50%;
+        object-fit: contain;
+    }
+    .name-text{
+        font-size: 30px;
+        font-weight: 600;
+        margin-top: 10px;
+    }
+    color: #223554;
+    &:hover{
+        box-shadow: 0px 4px 20px rgba(34, 53, 84, 0.1);
+    }
+}
+.experts-content{
+color: #223554;
+padding: 12px 32px;
+h1{
+    font-weight: 600;
+}
+.desc-expert{
+    font-size: 16px;
+    margin-top: 12px;
+    font-family: $base-font;
+}
+}
+
+.expert-bg-banner {
+  background-image: url('../../assets/images/experts-bg-banner.png'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+    padding: 16px 48px;
+  height: 300px;
+  .name-text{
+    font-size: 48px;
+    font-weight: 600;
+    color: #fff;
+  } 
+  .desc-expert{
+    font-size: 18px;
+    margin-top: 12px;
+    font-family: 'Nunito' ,sans-serif  ;
+    color: #fff;
+  }
+  .content{
+    color: $text-clr;
+    padding: 32px 0px;
+  }
+}
+.choose-arbisoft{
+    h1{
+        font-size: 48px;
+        font-weight: 600;
+        color: #223554;
+    }
+    span{
+        color: $primary-clr;
+    }
+    img{
+        height: 80px;
+    }
+}
+.num-card-container{
+    background-color:#f1f7ff;
+    border-radius: $bd-lg;
+.num-card-desc{
+    font-weight: 500;
+    color: #000;
+}
+}
+.expertHero{
+   
+    
+    .main-content{
+        position: relative;
+        max-width: 1400px;
+        margin: 0 auto;
+        gap: 200px;
+        padding: 72px 40px;
+       
+
+    }
+    .left-content{
+        max-width: 690px;
+
+        h1{
+            font-size: 60px;
+            color: #223554;
+        }
+        p{
+            font-size: 20px;
+        }
+    }
+    .right-content{
+        max-width: 470px;
+        .banner-form{
+            background-color: #223554;
+            padding: 24px 24px;
+            color: $text-clr;
+        }
+    }
+}

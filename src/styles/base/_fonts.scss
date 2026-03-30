@@ -1,0 +1,486 @@
+/* Poppins Bold */
+@font-face {
+  font-family: 'Poppins';
+  src: url('../../../public/fonts/Poppins-Bold.eot');
+  src: url('../../../public/fonts/Poppins-Bold.eot?#iefix') format('embedded-opentype'),
+       url('../../../public/fonts/Poppins-Bold.woff2') format('woff2'),
+       url('../../../public/fonts/Poppins-Bold.woff') format('woff'),
+       url('../../../public/fonts/Poppins-Bold.ttf') format('truetype'),
+       url('../../../public/fonts/Poppins-Bold.svg#Poppins-Bold') format('svg');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins Black */
+@font-face {
+  font-family: 'Poppins';
+  src: url('../../../public/fonts/Poppins-Black.eot');
+  src: url('../../../public/fonts/Poppins-Black.eot?#iefix') format('embedded-opentype'),
+       url('../../../public/fonts/Poppins-Black.woff2') format('woff2'),
+       url('../../../public/fonts/Poppins-Black.woff') format('woff'),
+       url('../../../public/fonts/Poppins-Black.ttf') format('truetype'),
+       url('../../../public/fonts/Poppins-Black.svg#Poppins-Black') format('svg');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins Black Italic */
+@font-face {
+  font-family: 'Poppins';
+  src: url('../../../public/fonts/Poppins-BlackItalic.eot');
+  src: url('../../../public/fonts/Poppins-BlackItalic.eot?#iefix') format('embedded-opentype'),
+       url('../../../public/fonts/Poppins-BlackItalic.woff2') format('woff2'),
+       url('../../../public/fonts/Poppins-BlackItalic.woff') format('woff'),
+       url('../../../public/fonts/Poppins-BlackItalic.ttf') format('truetype'),
+       url('../../../public/fonts/Poppins-BlackItalic.svg#Poppins-BlackItalic') format('svg');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Poppins Light */
+@font-face {
+  font-family: 'Poppins';
+  src: url('../../../public/fonts/Poppins-Light.eot');
+  src: url('../../../public/fonts/Poppins-Light.eot?#iefix') format('embedded-opentype'),
+       url('../../../public/fonts/Poppins-Light.woff2') format('woff2'),
+       url('../../../public/fonts/Poppins-Light.woff') format('woff'),
+       url('../../../public/fonts/Poppins-Light.ttf') format('truetype'),
+       url('../../../public/fonts/Poppins-Light.svg#Poppins-Light') format('svg');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins Medium */
+@font-face {
+  font-family: 'Poppins';
+  src: url('../../../public/fonts/Poppins-Medium.eot');
+  src: url('../../../public/fonts/Poppins-Medium.eot?#iefix') format('embedded-opentype'),
+       url('../../../public/fonts/Poppins-Medium.woff2') format('woff2'),
+       url('../../../public/fonts/Poppins-Medium.woff') format('woff'),
+       url('../../../public/fonts/Poppins-Medium.ttf') format('truetype'),
+       url('../../../public/fonts/Poppins-Medium.svg#Poppins-Medium') format('svg');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins Bold Italic */
+@font-face {
+  font-family: 'Poppins';
+  src: url('../../../public/fonts/Poppins-BoldItalic.eot');
+  src: url('../../../public/fonts/Poppins-BoldItalic.eot?#iefix') format('embedded-opentype'),
+       url('../../../public/fonts/Poppins-BoldItalic.woff2') format('woff2'),
+       url('../../../public/fonts/Poppins-BoldItalic.woff') format('woff'),
+       url('../../../public/fonts/Poppins-BoldItalic.ttf') format('truetype'),
+       url('../../../public/fonts/Poppins-BoldItalic.svg#Poppins-BoldItalic') format('svg');
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Poppins ExtraBold */
+@font-face {
+  font-family: 'Poppins';
+  src: url('../../../public/fonts/Poppins-ExtraBold.eot');
+  src: url('../../../public/fonts/Poppins-ExtraBold.eot?#iefix') format('embedded-opentype'),
+       url('../../../public/fonts/Poppins-ExtraBold.woff2') format('woff2'),
+       url('../../../public/fonts/Poppins-ExtraBold.woff') format('woff'),
+       url('../../../public/fonts/Poppins-ExtraBold.ttf') format('truetype'),
+       url('../../../public/fonts/Poppins-ExtraBold.svg#Poppins-ExtraBold') format('svg');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins Italic */
+@font-face {
+  font-family: 'Poppins';
+  src: url('../../../public/fonts/Poppins-Italic.eot');
+  src: url('../../../public/fonts/Poppins-Italic.eot?#iefix') format('embedded-opentype'),
+       url('../../../public/fonts/Poppins-Italic.woff2') format('woff2'),
+       url('../../../public/fonts/Poppins-Italic.woff') format('woff'),
+       url('../../../public/fonts/Poppins-Italic.ttf') format('truetype'),
+       url('../../../public/fonts/Poppins-Italic.svg#Poppins-Italic') format('svg');
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Poppins ExtraBold Italic */
+@font-face {
+  font-family: 'Poppins';
+  src: url('../../../public/fonts/Poppins-ExtraBoldItalic.eot');
+  src: url('../../../public/fonts/Poppins-ExtraBoldItalic.eot?#iefix') format('embedded-opentype'),
+       url('../../../public/fonts/Poppins-ExtraBoldItalic.woff2') format('woff2'),
+       url('../../../public/fonts/Poppins-ExtraBoldItalic.woff') format('woff'),
+       url('../../../public/fonts/Poppins-ExtraBoldItalic.ttf') format('truetype'),
+       url('../../../public/fonts/Poppins-ExtraBoldItalic.svg#Poppins-ExtraBoldItalic') format('svg');
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Poppins ExtraLight */
+@font-face {
+  font-family: 'Poppins';
+  src: url('../../../public/fonts/Poppins-ExtraLight.eot');
+  src: url('../../../public/fonts/Poppins-ExtraLight.eot?#iefix') format('embedded-opentype'),
+       url('../../../public/fonts/Poppins-ExtraLight.woff2') format('woff2'),
+       url('../../../public/fonts/Poppins-ExtraLight.woff') format('woff'),
+       url('../../../public/fonts/Poppins-ExtraLight.ttf') format('truetype'),
+       url('../../../public/fonts/Poppins-ExtraLight.svg#Poppins-ExtraLight') format('svg');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins ExtraLight Italic */
+@font-face {
+  font-family: 'Poppins';
+  src: url('../../../public/fonts/Poppins-ExtraLightItalic.eot');
+  src: url('../../../public/fonts/Poppins-ExtraLightItalic.eot?#iefix') format('embedded-opentype'),
+       url('../../../public/fonts/Poppins-ExtraLightItalic.woff2') format('woff2'),
+       url('../../../public/fonts/Poppins-ExtraLightItalic.woff') format('woff'),
+       url('../../../public/fonts/Poppins-ExtraLightItalic.ttf') format('truetype'),
+       url('../../../public/fonts/Poppins-ExtraLightItalic.svg#Poppins-ExtraLightItalic') format('svg');
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Poppins Light Italic */
+@font-face {
+  font-family: 'Poppins';
+  src: url('../../../public/fonts/Poppins-LightItalic.eot');
+  src: url('../../../public/fonts/Poppins-LightItalic.eot?#iefix') format('embedded-opentype'),
+       url('../../../public/fonts/Poppins-LightItalic.woff2') format('woff2'),
+       url('../../../public/fonts/Poppins-LightItalic.woff') format('woff'),
+       url('../../../public/fonts/Poppins-LightItalic.ttf') format('truetype'),
+       url('../../../public/fonts/Poppins-LightItalic.svg#Poppins-LightItalic') format('svg');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Poppins Thin */
+@font-face {
+  font-family: 'Poppins';
+  src: url('../../../public/fonts/Poppins-Thin.eot');
+  src: url('../../../public/fonts/Poppins-Thin.eot?#iefix') format('embedded-opentype'),
+       url('../../../public/fonts/Poppins-Thin.woff2') format('woff2'),
+       url('../../../public/fonts/Poppins-Thin.woff') format('woff'),
+       url('../../../public/fonts/Poppins-Thin.ttf') format('truetype'),
+       url('../../../public/fonts/Poppins-Thin.svg#Poppins-Thin') format('svg');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins SemiBold Italic */
+@font-face {
+  font-family: 'Poppins';
+  src: url('../../../public/fonts/Poppins-SemiBoldItalic.eot');
+  src: url('../../../public/fonts/Poppins-SemiBoldItalic.eot?#iefix') format('embedded-opentype'),
+       url('../../../public/fonts/Poppins-SemiBoldItalic.woff2') format('woff2'),
+       url('../../../public/fonts/Poppins-SemiBoldItalic.woff') format('woff'),
+       url('../../../public/fonts/Poppins-SemiBoldItalic.ttf') format('truetype'),
+       url('../../../public/fonts/Poppins-SemiBoldItalic.svg#Poppins-SemiBoldItalic') format('svg');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Poppins Regular */
+@font-face {
+  font-family: 'Poppins';
+  src: url('../../../public/fonts/Poppins-Regular.eot');
+  src: url('../../../public/fonts/Poppins-Regular.eot?#iefix') format('embedded-opentype'),
+       url('../../../public/fonts/Poppins-Regular.woff2') format('woff2'),
+       url('../../../public/fonts/Poppins-Regular.woff') format('woff'),
+       url('../../../public/fonts/Poppins-Regular.ttf') format('truetype'),
+       url('../../../public/fonts/Poppins-Regular.svg#Poppins-Regular') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins Medium Italic */
+@font-face {
+  font-family: 'Poppins';
+  src: url('../../../public/fonts/Poppins-MediumItalic.eot');
+  src: url('../../../public/fonts/Poppins-MediumItalic.eot?#iefix') format('embedded-opentype'),
+       url('../../../public/fonts/Poppins-MediumItalic.woff2') format('woff2'),
+       url('../../../public/fonts/Poppins-MediumItalic.woff') format('woff'),
+       url('../../../public/fonts/Poppins-MediumItalic.ttf') format('truetype'),
+       url('../../../public/fonts/Poppins-MediumItalic.svg#Poppins-MediumItalic') format('svg');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Poppins SemiBold */
+@font-face {
+  font-family: 'Poppins';
+  src: url('../../../public/fonts/Poppins-SemiBold.eot');
+  src: url('../../../public/fonts/Poppins-SemiBold.eot?#iefix') format('embedded-opentype'),
+       url('../../../public/fonts/Poppins-SemiBold.woff2') format('woff2'),
+       url('../../../public/fonts/Poppins-SemiBold.woff') format('woff'),
+       url('../../../public/fonts/Poppins-SemiBold.ttf') format('truetype'),
+       url('../../../public/fonts/Poppins-SemiBold.svg#Poppins-SemiBold') format('svg');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins Thin Italic */
+@font-face {
+  font-family: 'Poppins';
+  src: url('../../../public/fonts/Poppins-ThinItalic.eot');
+  src: url('../../../public/fonts/Poppins-ThinItalic.eot?#iefix') format('embedded-opentype'),
+       url('../../../public/fonts/Poppins-ThinItalic.woff2') format('woff2'),
+       url('../../../public/fonts/Poppins-ThinItalic.woff') format('woff'),
+       url('../../../public/fonts/Poppins-ThinItalic.ttf') format('truetype'),
+       url('../../../public/fonts/Poppins-ThinItalic.svg#Poppins-ThinItalic') format('svg');
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+    font-family: 'DM Sans 18pt';
+    src: url('../../../public/fonts/DMSans18pt-ExtraBold.eot');
+    src: url('../../../public/fonts/DMSans18pt-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('../../../public/fonts/DMSans18pt-ExtraBold.woff2') format('woff2'),
+        url('../../../public/fonts/DMSans18pt-ExtraBold.woff') format('woff'),
+        url('../../../public/fonts/DMSans18pt-ExtraBold.ttf') format('truetype'),
+        url('../../../public/fonts/DMSans18pt-ExtraBold.svg#DMSans18pt-ExtraBold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DM Sans 18pt';
+    src: url('../../../public/fonts/DMSans18pt-Bold.eot');
+    src: url('../../../public/fonts/DMSans18pt-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../../../public/fonts/DMSans18pt-Bold.woff2') format('woff2'),
+        url('../../../public/fonts/DMSans18pt-Bold.woff') format('woff'),
+        url('../../../public/fonts/DMSans18pt-Bold.ttf') format('truetype'),
+        url('../../../public/fonts/DMSans18pt-Bold.svg#DMSans18pt-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DM Sans 18pt';
+    src: url('../../../public/fonts/DMSans18pt-Light.eot');
+    src: url('../../../public/fonts/DMSans18pt-Light.eot?#iefix') format('embedded-opentype'),
+        url('../../../public/fonts/DMSans18pt-Light.woff2') format('woff2'),
+        url('../../../public/fonts/DMSans18pt-Light.woff') format('woff'),
+        url('../../../public/fonts/DMSans18pt-Light.ttf') format('truetype'),
+        url('../../../public/fonts/DMSans18pt-Light.svg#DMSans18pt-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DM Sans 24pt';
+    src: url('../../../public/fonts/DMSans24pt-Bold.eot');
+    src: url('../../../public/fonts/DMSans24pt-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../../../public/fonts/DMSans24pt-Bold.woff2') format('woff2'),
+        url('../../../public/fonts/DMSans24pt-Bold.woff') format('woff'),
+        url('../../../public/fonts/DMSans24pt-Bold.ttf') format('truetype'),
+        url('../../../public/fonts/DMSans24pt-Bold.svg#DMSans24pt-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DM Sans 24pt';
+    src: url('../../../public/fonts/DMSans24pt-ExtraBold.eot');
+    src: url('../../../public/fonts/DMSans24pt-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('../../../public/fonts/DMSans24pt-ExtraBold.woff2') format('woff2'),
+        url('../../../public/fonts/DMSans24pt-ExtraBold.woff') format('woff'),
+        url('../../../public/fonts/DMSans24pt-ExtraBold.ttf') format('truetype'),
+        url('../../../public/fonts/DMSans24pt-ExtraBold.svg#DMSans24pt-ExtraBold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DM Sans 24pt';
+    src: url('../../../public/fonts/DMSans24pt-ExtraLight.eot');
+    src: url('../../../public/fonts/DMSans24pt-ExtraLight.eot?#iefix') format('embedded-opentype'),
+        url('../../../public/fonts/DMSans24pt-ExtraLight.woff2') format('woff2'),
+        url('../../../public/fonts/DMSans24pt-ExtraLight.woff') format('woff'),
+        url('../../../public/fonts/DMSans24pt-ExtraLight.ttf') format('truetype'),
+        url('../../../public/fonts/DMSans24pt-ExtraLight.svg#DMSans24pt-ExtraLight') format('svg');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DM Sans 24pt';
+    src: url('../../../public/fonts/DMSans24pt-SemiBold.eot');
+    src: url('../../../public/fonts/DMSans24pt-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('../../../public/fonts/DMSans24pt-SemiBold.woff2') format('woff2'),
+        url('../../../public/fonts/DMSans24pt-SemiBold.woff') format('woff'),
+        url('../../../public/fonts/DMSans24pt-SemiBold.ttf') format('truetype'),
+        url('../../../public/fonts/DMSans24pt-SemiBold.svg#DMSans24pt-SemiBold') format('svg');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DM Sans 24pt';
+    src: url('../../../public/fonts/DMSans24pt-Thin.eot');
+    src: url('../../../public/fonts/DMSans24pt-Thin.eot?#iefix') format('embedded-opentype'),
+        url('../../../public/fonts/DMSans24pt-Thin.woff2') format('woff2'),
+        url('../../../public/fonts/DMSans24pt-Thin.woff') format('woff'),
+        url('../../../public/fonts/DMSans24pt-Thin.ttf') format('truetype'),
+        url('../../../public/fonts/DMSans24pt-Thin.svg#DMSans24pt-Thin') format('svg');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DM Sans';
+    src: url('../../../public/fonts/DMSans-BoldItalic.eot');
+    src: url('../../../public/fonts/DMSans-BoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('../../../public/fonts/DMSans-BoldItalic.woff2') format('woff2'),
+        url('../../../public/fonts/DMSans-BoldItalic.woff') format('woff'),
+        url('../../../public/fonts/DMSans-BoldItalic.ttf') format('truetype'),
+        url('../../../public/fonts/DMSans-BoldItalic.svg#DMSans-BoldItalic') format('svg');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DM Sans';
+    src: url('../../../public/fonts/DMSans-ExtraBold.eot');
+    src: url('../../../public/fonts/DMSans-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('../../../public/fonts/DMSans-ExtraBold.woff2') format('woff2'),
+        url('../../../public/fonts/DMSans-ExtraBold.woff') format('woff'),
+        url('../../../public/fonts/DMSans-ExtraBold.ttf') format('truetype'),
+        url('../../../public/fonts/DMSans-ExtraBold.svg#DMSans-ExtraBold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../../../public/fonts/Nunito-Black.eot');
+    src: url('../../../public/fonts/Nunito-Black.eot?#iefix') format('embedded-opentype'),
+        url('../../../public/fonts/Nunito-Black.woff2') format('woff2'),
+        url('../../../public/fonts/Nunito-Black.woff') format('woff'),
+        url('../../../public/fonts/Nunito-Black.ttf') format('truetype'),
+        url('../../../public/fonts/Nunito-Black.svg#Nunito-Black') format('svg');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../../../public/fonts/Nunito-ExtraBold.eot');
+    src: url('../../../public/fonts/Nunito-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('../../../public/fonts/Nunito-ExtraBold.woff2') format('woff2'),
+        url('../../../public/fonts/Nunito-ExtraBold.woff') format('woff'),
+        url('../../../public/fonts/Nunito-ExtraBold.ttf') format('truetype'),
+        url('../../../public/fonts/Nunito-ExtraBold.svg#Nunito-ExtraBold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../../../public/fonts/Nunito-Bold.eot');
+    src: url('../../../public/fonts/Nunito-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../../../public/fonts/Nunito-Bold.woff2') format('woff2'),
+        url('../../../public/fonts/Nunito-Bold.woff') format('woff'),
+        url('../../../public/fonts/Nunito-Bold.ttf') format('truetype'),
+        url('../../../public/fonts/Nunito-Bold.svg#Nunito-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../../../public/fonts/Nunito-ExtraLight.eot');
+    src: url('../../../public/fonts/Nunito-ExtraLight.eot?#iefix') format('embedded-opentype'),
+        url('../../../public/fonts/Nunito-ExtraLight.woff2') format('woff2'),
+        url('../../../public/fonts/Nunito-ExtraLight.woff') format('woff'),
+        url('../../../public/fonts/Nunito-ExtraLight.ttf') format('truetype'),
+        url('../../../public/fonts/Nunito-ExtraLight.svg#Nunito-ExtraLight') format('svg');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../../../public/fonts/Nunito-Light.eot');
+    src: url('../../../public/fonts/Nunito-Light.eot?#iefix') format('embedded-opentype'),
+        url('../../../public/fonts/Nunito-Light.woff2') format('woff2'),
+        url('../../../public/fonts/Nunito-Light.woff') format('woff'),
+        url('../../../public/fonts/Nunito-Light.ttf') format('truetype'),
+        url('../../../public/fonts/Nunito-Light.svg#Nunito-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../../../public/fonts/Nunito-Medium.eot');
+    src: url('../../../public/fonts/Nunito-Medium.eot?#iefix') format('embedded-opentype'),
+        url('../../../public/fonts/Nunito-Medium.woff2') format('woff2'),
+        url('../../../public/fonts/Nunito-Medium.woff') format('woff'),
+        url('../../../public/fonts/Nunito-Medium.ttf') format('truetype'),
+        url('../../../public/fonts/Nunito-Medium.svg#Nunito-Medium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../../../public/fonts/Nunito-Regular.eot');
+    src: url('../../../public/fonts/Nunito-Regular.eot?#iefix') format('embedded-opentype'),
+        url('../../../public/fonts/Nunito-Regular.woff2') format('woff2'),
+        url('../../../public/fonts/Nunito-Regular.woff') format('woff'),
+        url('../../../public/fonts/Nunito-Regular.ttf') format('truetype'),
+        url('../../../public/fonts/Nunito-Regular.svg#Nunito-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../../../public/fonts/Nunito-SemiBold.eot');
+    src: url('../../../public/fonts/Nunito-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('../../../public/fonts/Nunito-SemiBold.woff2') format('woff2'),
+        url('../../../public/fonts/Nunito-SemiBold.woff') format('woff'),
+        url('../../../public/fonts/Nunito-SemiBold.ttf') format('truetype'),
+        url('../../../public/fonts/Nunito-SemiBold.svg#Nunito-SemiBold') format('svg');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+

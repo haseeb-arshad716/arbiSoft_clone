@@ -1,0 +1,67 @@
+.life-at-arbisoft{
+    background: #000E26;
+    
+    .main-content{
+        padding: 50px 72px;
+        color: $text-clr;
+        align-items: center;
+        max-width: 1400px;
+        margin: 0 auto;
+        gap: 40px;
+        padding: 10px;
+        .left-content{
+            max-width: 652px;
+            .heading-arbi{
+                font-size: 60px;
+                font-weight: 600;
+                font-family: 'Inter',sans-serif;
+                margin-bottom: 0;
+                line-height: 1.1;
+            }
+            .desc-arbi{
+                font-size: 18px;
+            }
+        }
+        .right-content{
+            max-width: 652px;
+            text-align: center;
+            img{
+                object-fit: contain;
+                width: 470px;
+                height: 395px;
+                
+            }
+        }
+    }
+.cards{
+    .main-content{
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+}
+    
+}
+.img-wrapper {
+  position: relative; 
+
+  .img {
+    max-width: 445px;
+    width: 100%;
+    display: block;
+  }
+
+  .img-btn {
+    position: absolute;
+    bottom: 20px; 
+    left: 50px;    
+    background-color: $text-clr;
+    color:black;
+    padding: 10px 30px;
+    border: none;
+    border-radius: $bd-md;
+    cursor: pointer;
+    &:hover{
+        background-color: darken($text-clr, 10%);
+    }
+  }
+}

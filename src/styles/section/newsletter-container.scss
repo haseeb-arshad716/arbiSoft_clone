@@ -1,0 +1,61 @@
+.newsletter-container {
+  background-color: #001a34;
+  padding: 1em 1em;
+
+  .newsletter-main {
+    max-width: 1400px;
+    margin: 0 auto;
+
+    display: flex;
+    gap: 80px;
+    align-items: flex-start;
+
+    .left-content {
+      width: 650px;
+      color: white;
+      .left-heading{
+        font-size: 40px;
+        font-weight: 600;
+        
+      }
+      .left-description{
+        font-size: 20px;
+
+      }
+    }
+
+    .right-content {
+      width: 650px;
+      color: white;
+
+      .input-group {
+        display: flex;
+        width: 100%;
+      }
+
+      .input-wrapper {
+  position: relative;
+  width: 100%;}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 20px 16px; 
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 100%;
+  outline: none;
+}
+
+.input-wrapper button {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-radius: 8px;
+  padding: 8px 24px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}}}
+}

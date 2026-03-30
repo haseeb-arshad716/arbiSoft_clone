@@ -1,0 +1,38 @@
+.Client-container {
+    max-width: 1400px;
+    padding: 16px;
+    margin: 0 auto;
+
+    .para {
+        font-size: $text-xl;
+        font-weight: 600;
+        font-family: 'Inter', sans-serif;
+        color: #223554;
+    }
+
+    span {
+        color: $primary-clr;
+    }
+
+    .category-btn {
+        border: 1px solid#EFEFEF;
+        background: transparent;
+        border-radius: 25px;
+        font-size: 12px;
+        padding: 4px 15px;
+        cursor: pointer;
+        transition: 0.1s ease;
+
+        &.active {
+            background-color: $primary-clr;
+            color: white;
+        }
+    }
+
+    .all-txt {
+        border-right: 1px solid gray;
+        padding: 2px 5px;
+        font-size: 14px;
+
+    }
+}

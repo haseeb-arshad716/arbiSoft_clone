@@ -1,0 +1,48 @@
+.banner-bg {
+  background-color: $secondary-bg;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+
+ 
+
+  .banner-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 72px 16px;
+
+    .journey-para {
+      font-size: 45px;
+      font-family: $secondary-font;
+      font-weight: 600;
+      text-align: center;
+      color: #223554;
+    }
+
+    span {
+      color: $primary-clr;
+    }
+  }
+
+  .score-container {
+    display: flex;
+    text-align: center;
+    background-color: #0E3F8A;
+    font-family: $base-font;
+    padding: 1.25em 1.5em;
+    border-radius: $bd-lg;
+
+    .score-title {
+      font-size: 35px;
+      color: $text-clr;
+      font-weight: 600;
+      margin-bottom: 0;
+    }
+
+    .score-para {
+      font-size: $text-sm + 2px;
+      color: #d9d9d9;
+      font-weight: 400;
+    }
+  }
+}

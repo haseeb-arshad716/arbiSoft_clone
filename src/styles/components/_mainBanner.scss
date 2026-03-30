@@ -1,0 +1,71 @@
+.main-banner-container {
+    max-width: 1400px;
+    margin: 0 auto;
+
+    .main-content {
+        gap: 50px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .left-container {
+        max-width: 628px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .right-container {
+        max-width: 628px;
+        display: flex;
+        justify-content: flex-end;
+        object-fit: contain;
+
+        img {
+            width: 500px;
+            height: 100%;
+        }
+
+    }
+
+    .banner-text {
+        color: #F37224; 
+        font-size: 23px;
+        font-family: 'Inter', sans-serif;
+        padding:5px 15px;
+        border: 1px solid rgb(211, 208, 208);
+        border-radius: 25px;
+        display: inline-block;
+        width: fit-content;
+    }
+
+    .title {
+        font-size: 45px;
+        font-weight: 600;
+        font-family: 'Inter', sans-serif;
+        letter-spacing: normal;
+        word-spacing: -5px;
+        line-height: 1;
+        color: #223554;
+    }
+    .num-txt {
+        font-size: 40px;
+        font-weight: 600;
+        color: #223554;
+        line-height: 1.5;
+    }
+
+    .tit-desc {
+        font-size: 16px;
+        color: gray;
+        font-weight: 400;
+        color: #223554;
+    }
+
+    .stats {
+        border-left: 1px solid;
+    }
+
+
+}

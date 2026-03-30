@@ -1,0 +1,78 @@
+
+$card-max-width: 676px;
+$logo-max-width: 160px;
+$card-padding: 28px 32px;
+$primary-text: #1a1a1a;
+$secondary-text: #666;
+$border-color:#E5E5E5;
+.masonry-wrapper {
+  column-count: 2; 
+  column-gap: 16px; 
+  max-width: 1400px;
+  margin: 0 auto;
+
+  @media (max-width: 992px) {
+    column-count: 1; // Mobile/Tablet pe ek hi column dikhega
+  }
+
+  .masonry-item {
+    display: inline-block; // Ye zaroori hai taake card break na ho
+    width: 100%; 
+    margin-bottom: 24px; // Neechay wale card se gap
+    break-inside: avoid; // Card ko do hisso mein tootne se rokta hai
+  }
+}
+.client-card {
+  max-width: $card-max-width;
+  padding: $card-padding;
+  border-radius: 16px;
+  border: 1px solid $border-color;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  .card-logo {
+    img {
+      max-width: $logo-max-width;
+      height: auto;
+      display: block;
+    }
+  }
+
+  .card-description {
+    font-size:16px;
+    line-height: 1.4;
+    color: $primary-text;
+    margin: 0;
+    font-family: "Nunito",sans-serif;
+    font-weight: 400;
+  }
+
+  .card-footer {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    .avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .user-info {
+      display: flex;
+      flex-direction: column;
+
+      .name {
+        font-size: 16px;
+        color: $primary-text;
+        margin: 0;
+      }
+
+      .designation {
+        margin: 0;
+      }
+    }
+  }
+}

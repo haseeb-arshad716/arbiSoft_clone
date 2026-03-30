@@ -1,0 +1,49 @@
+.partner-container{
+    max-width: 1400px;
+    margin: 0 auto;
+    margin-top: 40px;
+    background-color: #F8F8F8;
+    color: #223554;
+    .title-partner{
+        font-size: 48px;
+        max-width: 820px;
+        margin: 0 auto;
+        font-weight: 600;
+        padding: 50px;
+    }
+   
+    
+}
+.partner-card {
+  padding: 51px 41px;
+  border: 1px solid #ccc;
+  max-width: 430px; 
+  background-color: white;
+}
+
+.top-section {
+  display: flex;
+  align-items: center;
+  gap: 20px; 
+}
+
+.partner-text h3 {
+  margin: 0;
+  font-size: px;
+  font-weight: 600;
+}
+
+.partner-text p {
+  margin: 4px 0 0 0;
+  font-size: 24px;
+  font-weight: 600;
+  
+}
+
+.partner-desc {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #333;
+  border-left:2px solid sandybrown ;
+  padding:0 20px;
+}

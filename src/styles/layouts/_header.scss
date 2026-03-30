@@ -1,0 +1,38 @@
+header{
+    padding: 8px 2.3em;
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+    background-color: white;
+    a{
+        font-size: 16px;
+        padding: 10px 16px;
+        text-decoration: none;
+        color: black;
+        font-family :$accent-font;
+        margin-inline-end: 5px;
+     
+        .icon{
+  transition: transform 0.3s ease;
+  &:hover {
+     transform: rotate(180deg);
+  }
+        }
+
+    }
+
+border-bottom: 1px solid $primary-clr;
+}
+.mega-menu{
+position: absolute;
+top: 101%;
+left: 0;
+width: 100vw;
+background: #fff;
+padding: 40px;
+box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+.mega-menu-container{
+    max-width: 1400px;
+    margin: 0 auto;
+}   

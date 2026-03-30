@@ -1,0 +1,42 @@
+.simple-banner-container{
+    background-color:#F0F7FD;
+    max-width: 1370px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3em;
+    
+    margin-bottom: 80px;
+   .row{
+    gap: 96px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   }
+    .left-content{
+        max-width: 590px;
+        .title{
+            color: #223554;
+            font-size: 35px;
+            font-weight: 600;
+            font-family: $secondary-font;
+            letter-spacing: -1px;
+            line-height: 35px;
+        }
+        .description{
+            font-family: $base-font;
+            font-size: 20px;
+        }
+    }
+    .right-content{
+        max-width: 590px;
+    }
+}
+.text-container{
+ font-family: "Inter",sans-serif;
+ font-weight: 600;
+ color: #223554;
+ font-size: 48px;
+ margin-bottom: 0;
+}

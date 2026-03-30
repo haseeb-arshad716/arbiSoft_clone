@@ -1,0 +1,24 @@
+.offering-container{
+    max-width: 1400px;
+    margin: 0 auto;
+    margin-top: 50px;
+    .top-content{
+        max-width: 1200px;
+        text-align: center;
+        margin: 0 auto;
+        .title{
+            font-size: 48px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            color: #46556F;
+         span{
+            color: $primary-clr;
+         }
+        }
+        .description{
+            font-family: $base-font;
+            font-size: 20px;;
+
+        }
+    }
+}

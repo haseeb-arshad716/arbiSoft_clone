@@ -1,0 +1,41 @@
+.about-container-bg {
+    background-image: url('../../../assets/images/banner_about_e03a2d2608.webp');
+    background-position: center;
+    padding: 20px 20px;
+    object-fit: contain;
+
+    .about-pg-container {
+        position: relative;
+        max-width: 1400px;
+        margin: 0 auto;
+        background-position: center;
+        color: white;
+        padding: 72px 16px;
+
+        .about-content {
+            max-width: 740px;
+
+            .title-about {
+                font-size: 60px;
+                line-height: 1.1;
+                font-weight: 700;
+            }
+
+            .desc-about {
+                font-size: 22px;
+                margin-top: 20px;
+            }
+
+            .about-img-container {
+                span {
+                    font-size: 18px;
+
+                    &:hover {
+                        color: $primary-clr;
+
+                    }
+                }
+            }
+        }
+    }
+}

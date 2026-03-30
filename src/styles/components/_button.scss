@@ -1,0 +1,12 @@
+.primary-button{
+    background-color: $primary-clr;
+    color: $text-clr;
+    border-radius: $bd-md;
+    font-family: "Nunito",sans-serif;
+    padding: 12px 36px;
+    font-size: $text-sm;
+    border: none;
+    &:hover {
+        background-color: darken ($primary-clr , 10%);
+    }
+}

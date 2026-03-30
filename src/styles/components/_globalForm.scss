@@ -1,0 +1,14 @@
+.banner-form{
+    background-color: #223554;
+    padding: 24px 24px;
+    border-radius: $bd-lg;
+    form{
+        input,textarea{
+            background-color: transparent;
+            border: transparent;
+            border-bottom: 1px solid #fff;
+            color: #ffffff;
+            padding: 8px 12px;
+        }
+    }
+}
