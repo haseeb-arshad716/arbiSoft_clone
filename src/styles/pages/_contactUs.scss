@@ -1,0 +1,53 @@
+.hero-contact{
+    background-image: url('../../assets/images/contactBg.webp');
+    background-color: rgb(249, 244, 244);
+    background-repeat: no-repeat;
+    position: relative;
+    .main-content-contact{
+        padding: 32px 72px;
+        color: $text-clr;
+        .main-title-contact{
+            font-size: 60px;
+            font-weight: 600;
+            letter-spacing: normal;
+            margin-bottom: 0;
+        }
+        .desc-contact{
+            font-size: 20px;
+        }
+    }
+.contact-container{
+    position: relative;
+    padding: 48px 48px;
+    border-radius: $bd-lg;
+  
+    background-color: #FBFBFB;
+    gap: 32px;
+    display: flex;
+    .left-container{
+        max-width: 750px;
+       
+    }
+    .right-container{
+        max-width: 470px;
+        
+            color: #223554;
+        .main-heading{
+            font-size: 35px;
+        }
+        .heading-score{
+            font-size: 18px;
+            font-weight: 500;
+            line-height: 1.2;
+            margin-bottom: 0;
+        
+        }
+        .desc-para{
+            margin-top: 5px;
+            font-size: 16px;
+            line-height: 1.2;
+        }
+    }
+}
+
+}

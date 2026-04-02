@@ -13,7 +13,7 @@ import EngagementModel from '../components/HeaderMegaMenu/EngagementModel';
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const navigate = useNavigate();
+
   return (
     <header className="custom-header">
       <div className="container-fluid">

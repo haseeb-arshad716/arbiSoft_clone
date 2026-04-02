@@ -19,17 +19,20 @@ h5{
     }
 
 .link-items {
+  
     font-size: 16px;
-    font-family: 'Inter', sans-serif;
-    padding: 4px 4px; 
+    font-family: 'Inter', sans-serif; 
+    margin-bottom: 2px;
     transition: 0.2s;
+    margin: 0;
+    padding: 4px 8px;
     &:hover {
         color: #FB9B39;
         background-color: #FFF6F1;
         border-radius: 8px;
         font-weight: 600;
         
-        transform: translateY(2px);
+        transform: translateY(1px);
     }}
     
 }

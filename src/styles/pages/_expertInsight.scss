@@ -50,6 +50,7 @@ h1{
   .content{
     color: $text-clr;
     padding: 32px 0px;
+
   }
 }
 .choose-arbisoft{
@@ -104,4 +105,35 @@ h1{
             color: $text-clr;
         }
     }
+}
+
+.content-container{
+    position: sticky;
+    padding: 10px ;
+    z-index: 100;
+    top: 12%;
+    h2{
+        border-bottom: 1px solid #000;
+        font-size: 24px;
+    }
+    ul{
+        text-decoration: none;
+        list-style: none;
+        width: 100%;
+        padding-left: 0;   
+  margin-left: 0; 
+        li{
+            border-bottom: 1px solid rgb(149, 146, 146);
+            padding: 8px;
+            font-size: 14px;
+             
+            &:hover{
+                color: $primary-clr;
+                
+            }
+        }
+    }
+}
+section {
+  scroll-margin-top: 10vh;
 }

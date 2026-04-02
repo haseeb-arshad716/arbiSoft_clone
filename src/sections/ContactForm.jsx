@@ -1,53 +1,80 @@
-import React from 'react';
-import { useState } from 'react';
+import React, { useState } from 'react';
 import img from '../assets/images/contact.webp';
 import Button from '../components/Button';
 import arrowSvg from '../assets/images/icon-arrow-right.svg';
-import { Check } from 'lucide-react';
+
+
 const ContactForm = () => {
-    const [name, setName] = useState("");
-    const [email, setEmail] = useState("");
-    const [textArea, setTextArea] = useState("");
-    const [selectValue, setSelectValue] = useState("");
-    const [phone, setPhone] = useState("");
-    const [budget, setBudget] = useState("");
-    const [success, setSuccess] = useState(false)
-    const [isChecked, setIsChecked] = useState(false);
-    const [error,setError] = useState("");
+
+    const [formData, setFormData] = useState({
+        name: "",
+        email: "",
+        phone: "",
+        textArea: "",
+        selectValue: "",
+        budget: "",
+        isChecked: false,
+    });
+
+    const [errors, setErrors] = useState({});
+    const [success, setSuccess] = useState(false);
+
+    // ✅ handle change (universal)
+    const handleChange = (e) => {
+        const { name, value, type, checked } = e.target;
+
+        setFormData({
+            ...formData,
+            [name]: type === "checkbox" ? checked : value,
+        });
+
+        setErrors({
+            ...errors,
+            [name]: "",
+        });
+    };
+
+    // ✅ validation
+    const validate = () => {
+        let newErrors = {};
+
+        if (!formData.name) newErrors.name = "Name is required";
+        if (!formData.email) newErrors.email = "Email is required";
+        if (!formData.phone) newErrors.phone = "Phone is required";
+        if (!formData.textArea) newErrors.textArea = "Project details required";
+        if (!formData.budget) newErrors.budget = "Budget is required";
+
+        return newErrors;
+    };
+
+    // ✅ submit
     const handleSubmit = (e) => {
         e.preventDefault();
 
-        if (!email || !phone || !textArea || !name) {
-            alert("kindly filled all inputs");
+        const validationErrors = validate();
+
+        if (Object.keys(validationErrors).length > 0) {
+            setErrors(validationErrors);
             setSuccess(false);
-            return
+            return;
         }
-         if (!budget) {
-        setError("please enter amount of budget");
-        return;
-    }
 
-        setSuccess(true)
+        console.log("Form Submitted:", formData);
+
+        setSuccess(true);
+
         setTimeout(() => {
-            setSuccess("")
+            setSuccess(false);
         }, 2000)
-        console.log("submited successfully");
-
-        console.log(email);
-        console.log("name:", name);
-        console.log("about project:", textArea);
-        console.log("phone:", phone);
-        console.log("checkbox:", isChecked);
-        console.log("budget:", budget);
-
-        setEmail("");
-        setName("");
-        setBudget("");
-        setIsChecked(false);
-        setSelectValue("");
-        setTextArea("");
-        setPhone("");
-
+        setFormData({
+            name: "",
+            email: "",
+            phone: "",
+            textArea: "",
+            selectValue: "",
+            budget: "",
+            isChecked: false,
+        });
     };
 
     return (
@@ -61,125 +88,127 @@ const ContactForm = () => {
             <div className="right-content bg-light">
                 <p className="heading">Have Questions? Let's <span> Talk.</span></p>
                 <p className="description">We have got the answers to your questions.</p>
-                <form action="submit" onSubmit={handleSubmit}>
+
+                <form onSubmit={handleSubmit}>
+
                     <div className="row d-flex">
                         <div className="col-lg-6">
-                            <input type="text" placeholder="Your name*" id='name' className="w-100" required
-                                name='name' value={name}
-                                onChange={(e) => setName(e.target.value)} />
+                            <input
+                                type="text"
+                                name="name"
+                                placeholder="Your name*"
+                                className="w-100"
+                                value={formData.name}
+                                onChange={handleChange}
+                            />
+                            {errors.name && <p className="error text-danger">{errors.name}</p>}
                         </div>
+
                         <div className="col-lg-6">
-                            <input type="email" placeholder="Your Email*" id='email' className="w-100" required
-                                name='email'
-                                value={email} onChange={(e) => setEmail(e.target.value)} />
+                            <input
+                                type="email"
+                                name="email"
+                                placeholder="Your Email*"
+                                className="w-100"
+                                value={formData.email}
+                                onChange={handleChange}
+                            />
+                            {errors.email && <p className="error text-danger">{errors.email}</p>}
                         </div>
                     </div>
 
                     <div className="row">
                         <div className="col-lg-12">
-                            <select name="service" id="service" className="w-100 service" value={selectValue}
-                                onChange={(e) => setSelectValue(e.target.value)}>
-                                <option value="" className="select">Select the Service you need*</option>
+                            <select
+                                name="selectValue"
+                                className="w-100 service"
+                                value={formData.selectValue}
+                                onChange={handleChange}
+                            >
+                                <option value="">Select the Service you need*</option>
+                                <optgroup label="Development and QA"> <option value="UX, Product and Design">UX, Product and Design</option> <option value="Backend Development Services">Backend Development</option> <option value="Frontend Development Services">Frontend Development Services</option> <option value="Custom Software Development">Custom Software Development</option> <option value="QA and Software Testing">QA and Software Testing</option> <option value="Backend Development Services">Backend Development</option> </optgroup> <optgroup label="Engagement Models"> <option value="Team Augmentation">Team Augmentation</option> <option value="Dedicated Teams">Dedicated Teams</option> <option value="Project Outsourcing">Project Outsourcing</option> </optgroup> <optgroup label="It operations"> <option value="DevOps Solutions">DevOps Solutions</option> <option value="Infrastructure Design">Infrastructure Design</option> <option value="Cyber Security">Cyber Security</option> <option value="Technical Support">Technical Support</option> </optgroup> <optgroup label="Mobility and Apps"> <option value="Android App Development">Android App Development</option> <option value="iOS App Development">iOS App Development</option> <option value="Web App Development">Web App Development</option> <option value="Mobile App Development">Mobile App Development</option> </optgroup>
 
-                                <optgroup label="Development and QA">
-                                    <option value="UX, Product and Design">UX, Product and Design</option>
-                                    <option value="Backend Development Services">Backend Development</option>
-                                    <option value="Frontend Development Services">Frontend Development Services</option>
-                                    <option value="Custom Software Development">Custom Software Development</option>
-                                    <option value="QA and Software Testing">QA and Software Testing</option>
-                                    <option value="Backend Development Services">Backend Development</option>
-                                </optgroup>
-
-                                <optgroup label="Engagement Models">
-                                    <option value="Team Augmentation">Team Augmentation</option>
-                                    <option value="Dedicated Teams">Dedicated Teams</option>
-                                    <option value="Project Outsourcing">Project Outsourcing</option>
-                                </optgroup>
-
-                                <optgroup label="It operations">
-                                    <option value="DevOps Solutions">DevOps Solutions</option>
-                                    <option value="Infrastructure Design">Infrastructure Design</option>
-                                    <option value="Cyber Security">Cyber Security</option>
-                                    <option value="Technical Support">Technical Support</option>
-                                </optgroup>
-
-                                <optgroup label="Mobility and Apps">
-                                    <option value="Android App Development">Android App Development</option>
-                                    <option value="iOS App Development">iOS App Development</option>
-                                    <option value="Web App Development">Web App Development</option>
-                                    <option value="Mobile App Development">Mobile App Development</option>
-                                </optgroup>
                             </select>
                         </div>
+                        {errors.selectValue && <p className="text-danger">Value is required</p>}
                     </div>
 
                     <div className="row d-flex align-items-center">
                         <div className="col-lg-2">
-                            <p className="code">
-                                Pk +92
-                                <span>
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16">
-                                        <path d="M1.5 5.5l6 6 6-6" />
-                                    </svg>
-                                </span>
-                            </p>
+                            <p className="code">Pk +92</p>
                         </div>
 
                         <div className="col-lg-10">
-                            <input type="text" className="w-100" placeholder="(XXX) xxxxxxxx*" name='phone'
-                                required
-                                id='phone' value={phone} onChange={(e) => setPhone(e.target.value)} />
+                            <input
+                                type="text"
+                                name="phone"
+                                placeholder="(XXX) xxxxxxxx*"
+                                className="w-100"
+                                value={formData.phone}
+                                onChange={handleChange}
+                            />
                         </div>
+
+                        {errors.phone && <p className="error text-danger">{errors.phone}</p>}
                     </div>
 
                     <div className="row">
-                        <div className="col ">
-                            <textarea placeholder="Please describe your project. *"
-                                id="project" className="w-100" name='project' value={textArea}
-                                onChange={(e) => setTextArea(e.target.value)}></textarea>
+                        <div className="col">
+                            <textarea
+                                name="textArea"
+                                placeholder="Please describe your project *"
+                                className="w-100"
+                                value={formData.textArea}
+                                onChange={handleChange}
+                            />
+                            {errors.textArea && <p className="error text-danger">{errors.textArea}</p>}
                         </div>
                     </div>
 
                     <div className="row">
                         <div className="col">
-                            <select name="budget" id="budget" className="w-100 budget"
-                                value={budget}
-                                onChange={(e) => setBudget(e.target.value)}>
-                                <option value="" disabled selected hidden>
-                                    What is your Budget? *
-                                </option>
-                                <option value="lt50000">Less than USD 50000</option>
-                                <option value="50000-100000">USD 50000 - USD 100000</option>
-                                <option value="100000-200000">USD 100000 - USD 200000</option>
-                                <option value="200000-500000">USD 200000 - USD 500000</option>
-                                <option value="gt500000">Above USD 500000</option>
+                            <select
+                                name="budget"
+                                className="w-100 budget"
+                                value={formData.budget}
+                                onChange={handleChange}
+                            >
+                                <option value="">What is your Budget? *</option>
+                                <option value="lt50000">Less than USD 50000</option> <option value="50000-100000">USD 50000 - USD 100000</option> <option value="100000-200000">USD 100000 - USD 200000</option> <option value="200000-500000">USD 200000 - USD 500000</option> <option value="gt500000">Above USD 500000</option>
                             </select>
+                            {errors.budget && <p className="error text-danger">{errors.budget}</p>}
                         </div>
-                        {error && <p style={{color:'red'}}>Please enter any amount of budget</p>}
                     </div>
 
-                    <div className="row ">
+                    <div className="row">
                         <div className="col d-flex align-items-center gap-2">
-                            <input type="checkbox" className="checkbox" name='nda' id='nda'
-                                value={isChecked}
-                                onChange={(e) => setIsChecked(e.target.checked)} />
+                            <input
+                                type="checkbox"
+                                name="isChecked"
+                                checked={formData.isChecked}
+                                onChange={handleChange}
+                            />
                             <span className="request">Request NDA</span>
                         </div>
                     </div>
+
                     {success && (
                         <div className="success-message">
                             <p>Thanks for contacting us</p>
                         </div>
-                    )}                    <div className="row ">
-                        <div className="col d-flex ">
-                            <Button >Submit
+                    )}
+
+                    <div className="row">
+                        <div className="col d-flex">
+                            <Button>
+                                Submit
                                 <img src={arrowSvg} alt="" className="arrow-svg ms-2" />
                             </Button>
                         </div>
                     </div>
+
                 </form>
             </div>
-
         </div>
     );
 };

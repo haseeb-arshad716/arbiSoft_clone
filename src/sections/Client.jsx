@@ -153,7 +153,6 @@ designation : "Program Manager, eHuman"
    <div className="Client-container mt-5 ">
    <div className="para text-center mb-5">What Our <span> Clients </span>Say About Us
    
-   
 </div>
 <div className="categories d-flex gap-2 align-items-center mb-4">
   <p className="mb-0 text-secondary all-txt" >All </p>
@@ -170,7 +169,7 @@ designation : "Program Manager, eHuman"
   <button
   onClick={() => handleCategoryClick("ecommerce")}
   className={`category-btn ${
-    selectedCategory === "ecommerce" ? "active" : ""
+    selectedCategory === "ecommerce" ? "active" : "not found"
   }`}
 >
   E-commerce

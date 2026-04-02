@@ -1,0 +1,22 @@
+.different-engagement-models{
+    max-width: 1200px;
+    margin: 0 auto;
+    color: #223554;
+    margin-top: 74px;
+    .title{
+        margin-top: 20px;
+        font-size: 48px;
+        font-weight: 600;
+        span{
+            color : $primary-clr;
+        }
+    }
+    .description{
+        font-size: 20px;
+        font-weight: 400;
+    }
+    .following{
+        font-size: 20px;
+        font-weight: 400;
+    }
+}

@@ -1,6 +1,6 @@
 import React from "react";
 
-const SimpleBanner = ({img,title,description,borderColor}) => {
+const SimpleBanner = ({img,title,description,borderColor,alt}) => {
   return (
     <section className= " simple-banner-container "
     style={{ borderTop: `10px solid ${borderColor}` }}>
@@ -10,7 +10,7 @@ const SimpleBanner = ({img,title,description,borderColor}) => {
          <p className="description">{description}</p>
         </div>
         <div className="right-content">
-          <img src={img} className="img-fluid" />
+          <img src={img} className="img-fluid" alt={alt} />
         </div>
       </div>
     </section>

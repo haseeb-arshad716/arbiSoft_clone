@@ -4,7 +4,7 @@ import edx from '../../assets/images/edx-logo.svg';
 import careem from '../../assets/images/careem_ffc8ee0def.webp';
 import worldBank from '../../assets/images/world_Bank.webp';
 import indeed from '../../assets/images/indeed_b6fb7a9731.webp';
-import { Users, Globe, Award, XIcon } from "lucide-react";
+import { Users, Globe, Award } from "lucide-react";
 import review1 from '../../assets/images/review1.webp';
 import review2 from '../../assets/images/review2.webp';
 import review3 from '../../assets/images/review3.webp';
@@ -106,10 +106,11 @@ const AboutMenu = () => {
               <ul>
                 <li ><Link to="/about" className="link-items"> About Us</Link></li>
                 <li><Link to="/products" className="link-items">Our Products</Link></li>
+                <li><Link to="/case-studies" className="link-items">Success Stories</Link></li>
                 <li><Link to='/blog' className="link-items">Blog</Link></li>
                 <li><Link to="/industries" className="link-items">Who we work with</Link></li>
                 <li><Link to="/testinomials" className="link-items">Testimonials</Link></li>
-                <li><Link to="/testinomials" className="link-items" Engagement Models>Engagement Models</Link></li>
+                <li><Link to="/engagement-model" className="link-items" Engagement Models>Engagement Models</Link></li>
                 <li><Link to='/expert-insights-for-media' className="link-items">Expert Insights for Media</Link></li>
               </ul>
             </div>

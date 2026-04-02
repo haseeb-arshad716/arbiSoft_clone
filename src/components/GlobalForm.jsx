@@ -100,7 +100,6 @@ const GlobalForm = () => {
               Submit
             </Button>
           </div>
-
         </div>
       </form>
     </div>

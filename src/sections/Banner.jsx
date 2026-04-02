@@ -6,7 +6,7 @@ import worldBank from '../assets/images/worldLogo.webp';
 import twinner from '../assets/images/twinner_7285f20ac9 (1).webp';
 import importIo from '../assets/images/import.io.webp';
 import cerp from '../assets/images/cerp.webp';
-import maiden from '../assets/images/maiden_century.webp';
+import maiden from '../assets/images/maiden_century_216e53b6e0 (1).webp';
 
 
 const images = [

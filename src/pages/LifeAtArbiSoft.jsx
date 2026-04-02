@@ -17,10 +17,10 @@ const LifeAtArbiSoft = () => {
                             <p className="heading-arbi ">
                                 What’s New with Arbisoft?
                             </p>
-                            <p className="desc-arbi">
+                            <p className="desc-arbi mt-5">
                                 Celebrating community wins, achievements and level ups!
                             </p>
-                            <div className="col d-flex gap-2 align-items-center">
+                            <div className="col d-flex gap-2 align-items-center hover-container">
                                 <img src={circle} alt="" />
                                 <span>Read More</span>
                             </div>

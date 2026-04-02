@@ -58,13 +58,13 @@ const ourSolutions = [
   { id: 6, title: "Agentic AI", path: "/cloud" },
 ]
 const usefulLinks = [
-  { id: 1, title: "About", path: "/mobile-app" },
-  { id: 2, title: "Contact us", path: "/web-dev" },
-  { id: 3, title: "Culture", path: "/design" },
-  { id: 4, title: "Blog", path: "/marketing" },
+  { id: 1, title: "About", path: "/about" },
+  { id: 2, title: "Contact us", path: "/contact-us" },
+  { id: 3, title: "Culture", path: "/life-at-arbisoft" },
+  { id: 4, title: "Blog", path: "/blog" },
   { id: 5, title: "Sitemap", path: "/cloud" },
   { id: 6, title: "Open Positions", path: "/cloud" },
-  { id: 7, title: "Media Inquiry", path: "/cloud" },
+  { id: 7, title: "Media Inquiry", path: "/expert-insights-for-media" },
 ]
 
 const Footer = () => {
@@ -120,7 +120,7 @@ const Footer = () => {
                 <ul className="links-list">
                   {ourServices.map((link) => (
                     <li key={link.id}>
-                      <Link href={link.path}>{link.title}</Link>
+                      <Link to={link.path}>{link.title}</Link>
                     </li>
                   ))}
                 </ul>
@@ -135,7 +135,7 @@ const Footer = () => {
                 <ul className="links-list">
                   {ourSolutions.map((link) => (
                     <li key={link.id}>
-                      <Link href={link.path}>{link.title}</Link>
+                      <Link to={link.path}>{link.title}</Link>
                     </li>
                   ))}
                 </ul>
@@ -149,7 +149,7 @@ const Footer = () => {
                 <ul className="links-list">
                   {usefulLinks.map((link) => (
                     <li key={link.id}>
-                      <Link href={link.path}>{link.title}</Link>
+                      <Link to={link.path}>{link.title}</Link>
                     </li>
                   ))}
                 </ul>
@@ -187,20 +187,20 @@ const Footer = () => {
           </div>
           <div />
           <div />
-          
+
         </div>
-       
-        
+
+
       </div>
-      
-             <div className="footer-container" style={{ display: 'flex', justifyContent: 'space-between', padding: '10px 10px ',borderTop:'1px solid gray' }}>
-  <div className="left-content">
-    Privacy Policy | Security Policy | Cookie Policy
-  </div>
-  <div className="right-content">
-    2025 Arbisoft. All rights Reserved.
-  </div>
-</div>
+
+      <div className="footer-container" style={{ display: 'flex', justifyContent: 'space-between', padding: '10px 10px ', borderTop: '1px solid gray' }}>
+        <div className="left-content">
+          Privacy Policy | Security Policy | Cookie Policy
+        </div>
+        <div className="right-content">
+          2025 Arbisoft. All rights Reserved.
+        </div>
+      </div>
     </section>
   )
 }

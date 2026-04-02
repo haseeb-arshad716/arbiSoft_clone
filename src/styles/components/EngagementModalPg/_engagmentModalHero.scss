@@ -1,0 +1,63 @@
+.hero-engagement {
+  padding: 72px;
+
+  background:
+    right top / 175px no-repeat url('../../../assets/images/engagement-ornament.png'),
+    left -70px top -70px / 190px no-repeat url('../../../assets/images/engagement-ornament.png'),
+    #223554; 
+
+  // optional (better control)
+  // background-color: #223554;
+
+    color: $text-clr;
+    .title-hero{
+        max-width: 1200px;
+        font-size: 60px;
+        line-height: 1.1;
+        font-weight: 600;
+    }
+    .left-content{
+        max-width: 560px;
+        .description-hero{
+            font-size: 20px;
+        }
+    }
+    .right-content{
+        max-width: 600px;
+        .img-container-hero {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+.img-card {
+  background:#9FBDDB;
+  padding: 16px;
+  color: $text-clr;
+  border-radius: 12px;
+  display: flex;
+  max-width: 170px;
+  min-width: 150px;
+  flex-direction: column;
+  align-items: center;   
+  justify-content: center; 
+  text-align: center;
+  
+
+  img {
+    width: 70px;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .img-title {
+    margin-top: 8px;
+    font-size: 16px;
+    font-weight: 400;
+  }
+}
+    }
+}
+
+

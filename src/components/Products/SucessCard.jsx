@@ -24,7 +24,6 @@ const SucessCard = ({ logo , desc}) => {
                     {desc}
                 </p>
                 
-                    
                     <div className="bottom-part" style={{ marginTop: 'auto' }}>
                          <Button
                     >View Case Study</Button> 
